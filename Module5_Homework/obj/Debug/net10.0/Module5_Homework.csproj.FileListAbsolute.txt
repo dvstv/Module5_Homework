@@ -1,0 +1,14 @@
+/Users/dasta/Module5_Homework/bin/Debug/net10.0/Module5_Homework
+/Users/dasta/Module5_Homework/bin/Debug/net10.0/Module5_Homework.deps.json
+/Users/dasta/Module5_Homework/bin/Debug/net10.0/Module5_Homework.runtimeconfig.json
+/Users/dasta/Module5_Homework/bin/Debug/net10.0/Module5_Homework.dll
+/Users/dasta/Module5_Homework/bin/Debug/net10.0/Module5_Homework.pdb
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/Module5_Homework.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/Module5_Homework.AssemblyInfoInputs.cache
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/Module5_Homework.AssemblyInfo.cs
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/Module5_Homework.csproj.CoreCompileInputs.cache
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/Module5_Homework.dll
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/refint/Module5_Homework.dll
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/Module5_Homework.pdb
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/Module5_Homework.genruntimeconfig.cache
+/Users/dasta/Module5_Homework/obj/Debug/net10.0/ref/Module5_Homework.dll
